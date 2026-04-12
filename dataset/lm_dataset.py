@@ -62,6 +62,7 @@ class SFTDataset(Dataset):
         self.eos_id = tokenizer(f'{tokenizer.eos_token}\n', add_special_tokens=False).input_ids
     def __len__(self):
         return len(self.samples)
+    #构造输入
     def create_chat_prompt(self,conversations):
         messages = []
         tools = None
